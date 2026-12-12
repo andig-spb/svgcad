@@ -2291,7 +2291,7 @@ function saveFileDisk(){
 
     let reqURL = new XMLHttpRequest();
     reqURL.open('GET', 'https://cloud-api.yandex.net/v1/disk/resources/upload?path='+encodeURI(fileName.value+'.svg')+'&overwrite=true&fields=');
-    reqURL.setRequestHeader('Authorization','OAuth y0__xCUqMlcGLvDLCC3pPCiFDCn6pr3B7W_HDXWOmthH181gOOK3SFFZWgo');
+    reqURL.setRequestHeader('Authorization','OAuth Здесь токен яндекс диска');
     reqURL.setRequestHeader('Content-type','application/x-www-form-urlencoded');
     reqURL.send();
     reqURL.onerror = function() { alert('Ошибка соединения'); }
